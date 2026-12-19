@@ -6,7 +6,7 @@ Bureau i3 pour **Parrot OS**, Kali ou Debian : barre à pilules, terminal
 transparent avec flou, tmux, fonds d'écran interchangeables et deux styles
 de terminal (Parrot ou Kali).
 
-![aperçu](screenshots/apercu.png)
+![aperçu](screenshots/preview.png)
 
 | Rôle            | Outil                                  |
 |-----------------|----------------------------------------|

@@ -1,5 +1,7 @@
 # Aide-mémoire i3-rice
 
+*English version: [CHEATSHEET.en.md](CHEATSHEET.en.md).*
+
 Toutes les commandes utiles, pour un clavier américain (QWERTY).
 `Win` = touche logo Windows. « puis » = relâche avant d'appuyer sur la suivante.
 

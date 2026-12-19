@@ -6,7 +6,7 @@ An i3 desktop for **Parrot OS**, Kali or Debian: pill-style bar, blurred
 transparent terminal, tmux, switchable wallpapers and two terminal styles
 (Parrot or Kali).
 
-![preview](screenshots/apercu.png)
+![preview](screenshots/preview.png)
 
 | Role            | Tool                                    |
 |-----------------|-----------------------------------------|
@@ -136,7 +136,7 @@ folder are those of your session.
 ## Shortcuts
 
 The full cheat sheet (i3, tmux, shell, copy and paste with a virtual
-machine) is in [CHEATSHEET.md](CHEATSHEET.md) (in French).
+machine) is in [CHEATSHEET.en.md](CHEATSHEET.en.md).
 
 `Super` = Windows key.
 
@@ -173,7 +173,7 @@ machine) is in [CHEATSHEET.md](CHEATSHEET.md) (in French).
 ## Troubleshooting
 
 - **Copy and paste with the host in a virtual machine**: see section 6 of
-  [CHEATSHEET.md](CHEATSHEET.md).
+  [CHEATSHEET.en.md](CHEATSHEET.en.md).
 - **Opaque terminal**: picom is not running. Read `/tmp/picom.log`, then
   relaunch `~/.config/picom/launch.sh`.
 - **Flickering screen / VM**: in `picom/picom.conf`, replace
