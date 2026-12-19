@@ -182,3 +182,13 @@ machine) is in [CHEATSHEET.en.md](CHEATSHEET.en.md).
   `./install.sh` or check `fc-list | grep "Nerd Font"`.
 - **No bar**: read `/tmp/polybar-*.log`.
 - **No i3 session at login**: `sudo apt install i3-wm xserver-xorg`.
+
+## License
+
+The code and configs in this repo are released under the [MIT](LICENSE)
+license: copy, change and reuse them freely, keeping the author notice.
+
+The wallpapers in `wallpapers/` are **not** covered by this license. They
+belong to their respective authors; several come from the backgrounds shipped
+with Parrot OS. They are bundled for convenience. If you made one of them and
+want it removed, open an issue.

@@ -185,3 +185,15 @@ virtuelle) est dans [CHEATSHEET.md](CHEATSHEET.md).
   `./install.sh` ou vérifie `fc-list | grep "Nerd Font"`.
 - **Barre absente** : lis `/tmp/polybar-*.log`.
 - **Pas de session i3 à la connexion** : `sudo apt install i3-wm xserver-xorg`.
+
+## Licence
+
+Le code et les configs de ce dépôt sont sous licence [MIT](LICENSE) : tu peux
+les copier, les modifier et les réutiliser librement, en gardant la mention
+de l'auteur.
+
+Les fonds d'écran du dossier `wallpapers/` ne sont **pas** couverts par cette
+licence. Ils appartiennent à leurs auteurs respectifs ; plusieurs viennent des
+fonds fournis avec Parrot OS. Ils sont inclus pour faciliter l'installation.
+Si tu es l'auteur de l'un d'eux et que tu souhaites son retrait, ouvre une
+issue.
