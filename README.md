@@ -34,7 +34,7 @@ connexion. Pour zsh par défaut : `chsh -s "$(command -v zsh)"`.
 
 ## Fonds d'écran
 
-Six fonds sont fournis et copiés dans `~/Pictures/wallpapers/`. Ajoute les
+44 fonds sont fournis et copiés dans `~/Pictures/wallpapers/`. Ajoute les
 tiens dans ce même dossier (jpg, png, webp).
 
 ![fonds fournis](screenshots/fonds.jpg)
