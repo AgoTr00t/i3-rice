@@ -19,18 +19,85 @@ de terminal (Parrot ou Kali).
 
 ## Installation
 
+Prévu pour Parrot OS, Kali et Debian 12 ou plus récent. Compte environ cinq minutes
+avec une connexion correcte (la police Nerd Font pèse une centaine de Mo).
+
+### 1. Récupérer le dépôt et lancer le script
+
 ```bash
+sudo apt install -y git
 git clone https://github.com/AgoTr00t/i3-rice.git
 cd i3-rice
 ./install.sh
 ```
 
-Le script installe les paquets avec apt, télécharge la police, sauvegarde
-tes configs existantes dans `~/.config-backup-DATE`, puis copie celles du
-dépôt. Ton bureau actuel (KDE, MATE…) n'est pas touché.
+Le script demande ton mot de passe sudo une fois, puis fait tout seul :
 
-Ensuite, déconnecte-toi et choisis la session **i3** sur l'écran de
-connexion. Pour zsh par défaut : `chsh -s "$(command -v zsh)"`.
+1. installe les paquets avec apt : i3, polybar, picom, kitty, tmux, rofi,
+   dunst, feh, zsh, flameshot, thunar, imagemagick, outils réseau et son ;
+2. télécharge JetBrainsMono Nerd Font dans `~/.local/share/fonts` (icônes
+   de la barre) ;
+3. sauvegarde tes configs existantes dans `~/.config-backup-DATE`, puis
+   copie celles du dépôt dans `~/.config` ;
+4. branche l'invite Parrot ou Kali dans ton `.zshrc` et ton `.bashrc`,
+   sans écraser le reste ;
+5. copie les 44 fonds dans `~/Pictures/wallpapers/` ;
+6. détecte VirtualBox, VMware ou QEMU/KVM et installe les outils invité
+   pour le presse-papiers partagé avec l'hôte.
+
+Ton bureau actuel (MATE, KDE, XFCE…) n'est pas touché : i3 s'ajoute à côté
+et tu peux revenir à l'ancien à tout moment depuis l'écran de connexion.
+
+### 2. Ouvrir la session i3
+
+Déconnecte-toi. Sur l'écran de connexion, clique sur l'icône de session
+(engrenage ou petit menu, selon l'écran) et choisis **i3**, puis connecte-toi.
+
+Pour avoir zsh par défaut (l'invite Parrot/Kali marche aussi en bash) :
+
+```bash
+chsh -s "$(command -v zsh)"
+```
+
+### 3. Premiers pas
+
+`Super` = touche Windows.
+
+| Touches                     | Action                               |
+|-----------------------------|--------------------------------------|
+| `Super+Entrée`              | terminal kitty                       |
+| `Super+Maj+Entrée`          | terminal dans tmux                   |
+| `Super+d`                   | lanceur d'applications               |
+| `Super+w` / `Super+Maj+w`   | fond suivant / menu avec miniatures  |
+| `Super+t` ou `theme toggle` | bascule style Parrot / Kali          |
+| `Super+x`                   | verrouiller (fond flouté)            |
+| `Super+Échap`               | menu session                         |
+| `Super+Maj+q`               | fermer la fenêtre                    |
+
+Tous les raccourcis i3, tmux et shell sont dans [CHEATSHEET.md](CHEATSHEET.md).
+
+### Mettre à jour
+
+```bash
+cd i3-rice
+git pull
+./install.sh
+```
+
+Le script resauvegarde tes configs avant de les remplacer. Si tu as modifié
+des fichiers dans `~/.config`, récupère-les dans `~/.config-backup-DATE`.
+
+### Désinstaller
+
+Choisis ton ancien bureau sur l'écran de connexion, puis :
+
+```bash
+rm -rf ~/.config/{i3,polybar,picom,kitty,rofi,dunst,tmux,zsh}
+cp -r ~/.config-backup-DATE/* ~/.config/   # si tu veux retrouver tes anciennes configs
+```
+
+Retire aussi la ligne `source ~/.config/zsh/prompt.zsh` de `~/.zshrc` et
+`prompt.bash` de `~/.bashrc`.
 
 ## Fonds d'écran
 
