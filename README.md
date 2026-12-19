@@ -165,6 +165,19 @@ virtuelle) est dans [CHEATSHEET.md](CHEATSHEET.md).
 | `Impr écran`            | capture (flameshot)            |
 | `Super+Maj+c` / `+r`    | recharger / redémarrer i3      |
 
+## Réglages
+
+Pas de centre de configuration sous i3 : un petit outil par réglage.
+
+| Réglage                      | Outil / touches                                  |
+|------------------------------|--------------------------------------------------|
+| Son (volume, sortie, micro)  | `pavucontrol` (`Super+d`, tape `pavucontrol`), molette sur la pilule son |
+| Wi-Fi / réseau               | clic sur la pilule réseau, ou `nmtui`            |
+| Écrans, résolution           | `arandr`                                         |
+| Thème, icônes, polices GTK   | `lxappearance`                                   |
+| Disposition clavier          | `setxkbmap us` / `setxkbmap fr`                  |
+| Éteindre, redémarrer         | `Super+Échap`                                    |
+
 ## Personnaliser
 
 - **Couleurs** : `#7ec46b` (accent) et `#1a1e29` (pilules) reviennent dans

@@ -25,6 +25,7 @@ PKGS=(
     polybar rofi picom kitty tmux dunst libnotify-bin feh zsh
     brightnessctl pulseaudio-utils flameshot thunar lxappearance
     network-manager fonts-jetbrains-mono curl unzip fontconfig mesa-utils
+    pavucontrol arandr
 )
 # Attend jusqu'à 3 minutes si une autre installation tient le verrou
 # (mises à jour automatiques juste après le démarrage, par exemple).
@@ -136,6 +137,13 @@ case "$VIRT" in
 esac
 # Lance l'agent tout de suite si une session graphique est ouverte.
 [ -n "${DISPLAY:-}" ] && "$CONF/i3/scripts/vm-tools.sh" >/dev/null 2>&1
+
+# ── 7. Session i3 déjà ouverte : recharge la config pour activer les
+#       nouveaux raccourcis sans se déconnecter ─────────────────────────
+if [ -n "${DISPLAY:-}" ] && command -v i3-msg >/dev/null && i3-msg -t get_version >/dev/null 2>&1; then
+    i3-msg reload >/dev/null 2>&1 && say "Config i3 rechargée (nouveaux raccourcis actifs)"
+    [ -x "$CONF/polybar/launch.sh" ] && "$CONF/polybar/launch.sh" >/dev/null 2>&1
+fi
 
 say "Terminé."
 cat <<'EOT'

@@ -162,6 +162,19 @@ machine) is in [CHEATSHEET.en.md](CHEATSHEET.en.md).
 | `Print Screen`           | screenshot (flameshot)          |
 | `Super+Shift+c` / `+r`   | reload / restart i3             |
 
+## Settings
+
+There is no control centre under i3: one small tool per setting.
+
+| Setting                      | Tool / keys                                      |
+|------------------------------|--------------------------------------------------|
+| Sound (volume, output, mic)  | `pavucontrol` (`Super+d`, type `pavucontrol`), scroll on the sound pill |
+| Wi-Fi / network              | click the network pill, or `nmtui`               |
+| Screens, resolution          | `arandr`                                         |
+| GTK theme, icons, fonts      | `lxappearance`                                   |
+| Keyboard layout              | `setxkbmap us` / `setxkbmap fr`                  |
+| Power off, reboot            | `Super+Esc`                                      |
+
 ## Customise
 
 - **Colours**: `#7ec46b` (accent) and `#1a1e29` (pills) appear in every
