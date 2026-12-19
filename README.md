@@ -179,12 +179,16 @@ virtuelle) est dans [CHEATSHEET.md](CHEATSHEET.md).
   de [CHEATSHEET.md](CHEATSHEET.md).
 - **Terminal opaque** : picom ne tourne pas. Lis `/tmp/picom.log`, puis
   relance `~/.config/picom/launch.sh`.
-- **Écran qui scintille / VM** : dans `picom/picom.conf`, remplace
-  `backend = "glx"` par `"xrender"` (plus de flou, transparence conservée).
+- **Écran qui scintille, machine qui rame / VM** : le lanceur passe tout seul
+  en mode léger (xrender, sans flou) quand il détecte un rendu logiciel. Pour
+  forcer : `~/.config/picom/launch.sh leger`, retour avec `... complet` ou `... auto`.
 - **Carrés à la place des icônes** : la police Nerd Font manque ; relance
   `./install.sh` ou vérifie `fc-list | grep "Nerd Font"`.
 - **Barre absente** : lis `/tmp/polybar-*.log`.
 - **Pas de session i3 à la connexion** : `sudo apt install i3-wm xserver-xorg`.
+- **`install.sh` s'arrête sur « Installation interrompue »** : apt n'a pas pu
+  installer les paquets (pas de réseau, verrou tenu par une mise à jour
+  automatique, dépôts cassés). Lis l'erreur affichée au-dessus, corrige, relance.
 
 ## Licence
 

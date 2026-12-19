@@ -24,20 +24,41 @@ PKGS=(
     xserver-xorg xinit i3-wm i3lock imagemagick x11-utils
     polybar rofi picom kitty tmux dunst libnotify-bin feh zsh
     brightnessctl pulseaudio-utils flameshot thunar lxappearance
-    network-manager fonts-jetbrains-mono curl unzip fontconfig
+    network-manager fonts-jetbrains-mono curl unzip fontconfig mesa-utils
 )
+# Attend jusqu'à 3 minutes si une autre installation tient le verrou
+# (mises à jour automatiques juste après le démarrage, par exemple).
+APT=(sudo DEBIAN_FRONTEND=noninteractive apt-get -o DPkg::Lock::Timeout=180)
+APT_LOG="$(mktemp)"
+
 say "Installation des paquets (sudo)"
-sudo apt-get update
+"${APT[@]}" update || warn "apt update a échoué : vérifie ta connexion internet."
 MISSING=()
-if ! sudo DEBIAN_FRONTEND=noninteractive apt-get install -y "${PKGS[@]}"; then
+if ! "${APT[@]}" install -y "${PKGS[@]}"; then
     warn "Installation groupée impossible, essai paquet par paquet"
     for p in "${PKGS[@]}"; do
-        sudo DEBIAN_FRONTEND=noninteractive apt-get install -y "$p" </dev/null >/dev/null 2>&1 \
-            || MISSING+=("$p")
+        if ! "${APT[@]}" install -y "$p" </dev/null >"$APT_LOG" 2>&1; then
+            MISSING+=("$p")
+            warn "échec pour $p :"
+            tail -n 3 "$APT_LOG" | sed 's/^/      /'
+        fi
     done
 fi
+rm -f "$APT_LOG"
 if [ "${#MISSING[@]}" -gt 0 ]; then
     warn "Paquets non installés : ${MISSING[*]}"
+fi
+
+# Sans ces programmes le bureau ne peut pas démarrer : on s'arrête ici
+# plutôt que d'annoncer « Terminé » à tort.
+ABSENT=()
+for c in i3 polybar picom kitty rofi; do
+    command -v "$c" >/dev/null || ABSENT+=("$c")
+done
+if [ "${#ABSENT[@]}" -gt 0 ] || [ ! -f /usr/share/xsessions/i3.desktop ]; then
+    warn "Installation interrompue. Programmes absents : ${ABSENT[*]:-aucun} (session i3 : $([ -f /usr/share/xsessions/i3.desktop ] && echo ok || echo absente))"
+    warn "Corrige l'erreur apt affichée plus haut (connexion, verrou, dépôts), puis relance ./install.sh"
+    exit 1
 fi
 
 # ── 2. Police Nerd Font (icônes de la barre) ─────────────────
@@ -117,7 +138,7 @@ esac
 [ -n "${DISPLAY:-}" ] && "$CONF/i3/scripts/vm-tools.sh" >/dev/null 2>&1
 
 say "Terminé."
-cat <<'EOF'
+cat <<'EOT'
 
   1. Ajoute tes fonds d'écran dans ~/Pictures/wallpapers/
   2. Déconnecte-toi, puis choisis la session "i3" sur l'écran de connexion
@@ -126,7 +147,7 @@ cat <<'EOF'
      Super+t ou "theme parrot" / "theme kali" = style du terminal
   4. Pour utiliser zsh par défaut :  chsh -s "$(command -v zsh)"
 
-EOF
+EOT
 if [ -n "$HOST_STEP" ]; then
     printf '  Copier-coller avec Windows :\n    - %s\n    - puis redémarre la machine virtuelle\n\n' "$HOST_STEP"
 fi

@@ -176,12 +176,16 @@ machine) is in [CHEATSHEET.en.md](CHEATSHEET.en.md).
   [CHEATSHEET.en.md](CHEATSHEET.en.md).
 - **Opaque terminal**: picom is not running. Read `/tmp/picom.log`, then
   relaunch `~/.config/picom/launch.sh`.
-- **Flickering screen / VM**: in `picom/picom.conf`, replace
-  `backend = "glx"` with `"xrender"` (no more blur, transparency kept).
+- **Flickering screen, sluggish machine / VM**: the launcher switches to a
+  light mode by itself (xrender, no blur) when it detects software rendering.
+  To force it: `~/.config/picom/launch.sh leger`, back with `... complet` or `... auto`.
 - **Squares instead of icons**: the Nerd Font is missing; rerun
   `./install.sh` or check `fc-list | grep "Nerd Font"`.
 - **No bar**: read `/tmp/polybar-*.log`.
 - **No i3 session at login**: `sudo apt install i3-wm xserver-xorg`.
+- **`install.sh` stops with "Installation interrompue"**: apt could not install
+  the packages (no network, lock held by an automatic update, broken repos).
+  Read the error printed above it, fix it, rerun.
 
 ## License
 
