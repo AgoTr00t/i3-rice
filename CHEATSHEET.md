@@ -240,12 +240,13 @@ systèmes pour lesquels tu as un accord écrit.
 
 | Tu veux…                        | Touches                                  |
 |---------------------------------|------------------------------------------|
+| Menu Paramètres (son, réseau, écrans, apparence…) | `Win` + `P`            |
 | Verrouiller                     | `Win` + `X`                              |
 | Menu éteindre / déconnexion     | `Win` + `esc`                            |
 | Recharger la config i3          | `Win` + `shift` + `C`                    |
 | Redémarrer i3 (sans tout fermer)| `Win` + `shift` + `R`                    |
 | Volume + / - / muet             | `Win` + `=` / `Win` + `-` / `Win` + `M`  |
-| Volume (touches multimédia)     | `f5` `f6` `f7` (icônes haut-parleur, avec `fn` si besoin ; souvent capturées par l'hôte en VM) |
+| Volume (touches multimédia)     | touches avec icône haut-parleur : `f1` `f2` `f3` sur ThinkPad, `f5`-`f7` sur d'autres (avec `fn` si besoin) ; souvent capturées par l'hôte en VM |
 | Volume à la souris              | molette sur la pilule son de la barre, clic pour couper/rétablir |
 | Luminosité                      | `f3` `f4` (icônes soleil, avec `fn` si besoin) |
 

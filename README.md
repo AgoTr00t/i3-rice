@@ -73,6 +73,7 @@ chsh -s "$(command -v zsh)"
 | `Super+w` / `Super+Maj+w`   | fond suivant / menu avec miniatures  |
 | `Super+t` ou `theme toggle` | bascule style Parrot / Kali          |
 | `Super+x`                   | verrouiller (fond flouté)            |
+| `Super+p`                   | menu Paramètres                      |
 | `Super+Échap`               | menu session                         |
 | `Super+Maj+q`               | fermer la fenêtre                    |
 
@@ -160,6 +161,7 @@ virtuelle) est dans [CHEATSHEET.md](CHEATSHEET.md).
 | `Super+Maj+Espace`      | fenêtre flottante              |
 | `Super+r`               | mode redimensionnement         |
 | `Super+x`               | verrouiller                    |
+| `Super+p`               | menu Paramètres                |
 | `Super+=` / `Super+-` / `Super+m` | volume + / - / muet      |
 | `Super+Échap`           | menu session                   |
 | `Impr écran`            | capture (flameshot)            |
@@ -167,7 +169,9 @@ virtuelle) est dans [CHEATSHEET.md](CHEATSHEET.md).
 
 ## Réglages
 
-Pas de centre de configuration sous i3 : un petit outil par réglage.
+Pas de centre de configuration sous i3 : un petit outil par réglage. Le menu
+**`Super+p`** les rassemble (son, réseau, écrans, apparence, clavier, fond,
+style du terminal, effets, session).
 
 | Réglage                      | Outil / touches                                  |
 |------------------------------|--------------------------------------------------|

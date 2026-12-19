@@ -93,7 +93,7 @@ done
 [ -d "$BACKUP" ] && warn "Anciennes configs sauvegardées dans $BACKUP"
 
 chmod +x "$CONF/i3/scripts/"*.sh "$CONF/polybar/launch.sh" "$CONF/picom/launch.sh" \
-         "$CONF/polybar/scripts/"*.sh "$CONF/rofi/powermenu.sh"
+         "$CONF/polybar/scripts/"*.sh "$CONF/rofi/powermenu.sh" "$CONF/rofi/settings.sh"
 
 # ── 4. Invite (zsh et bash) + style du terminal ───────────────────────────────
 if [ ! -f "$HOME/.zshrc" ]; then
@@ -151,6 +151,7 @@ cat <<'EOT'
   1. Ajoute tes fonds d'écran dans ~/Pictures/wallpapers/
   2. Déconnecte-toi, puis choisis la session "i3" sur l'écran de connexion
   3. Super+Entrée = terminal   Super+d = lanceur   Super+Maj+q = fermer
+     Super+p = menu Paramètres (son, réseau, écrans, apparence…)
      Super+w = fond suivant    Super+Maj+w = choisir un fond
      Super+t ou "theme parrot" / "theme kali" = style du terminal
   4. Pour utiliser zsh par défaut :  chsh -s "$(command -v zsh)"

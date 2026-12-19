@@ -72,6 +72,7 @@ chsh -s "$(command -v zsh)"
 | `Super+w` / `Super+Shift+w` | next wallpaper / picker with thumbs  |
 | `Super+t` or `theme toggle` | switch Parrot / Kali style           |
 | `Super+x`                   | lock screen (blurred wallpaper)      |
+| `Super+p`                   | Settings menu                        |
 | `Super+Esc`                 | session menu                         |
 | `Super+Shift+q`             | close window                         |
 
@@ -157,6 +158,7 @@ machine) is in [CHEATSHEET.en.md](CHEATSHEET.en.md).
 | `Super+Shift+Space`      | floating window                 |
 | `Super+r`                | resize mode                     |
 | `Super+x`                | lock                            |
+| `Super+p`                | Settings menu                   |
 | `Super+=` / `Super+-` / `Super+m` | volume up / down / mute  |
 | `Super+Esc`              | session menu                    |
 | `Print Screen`           | screenshot (flameshot)          |
@@ -164,7 +166,9 @@ machine) is in [CHEATSHEET.en.md](CHEATSHEET.en.md).
 
 ## Settings
 
-There is no control centre under i3: one small tool per setting.
+There is no control centre under i3: one small tool per setting. The
+**`Super+p`** menu gathers them (sound, network, screens, looks, keyboard,
+wallpaper, terminal style, effects, session).
 
 | Setting                      | Tool / keys                                      |
 |------------------------------|--------------------------------------------------|

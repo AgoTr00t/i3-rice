@@ -238,12 +238,13 @@ systems you have written permission for.
 
 | You want to…                    | Keys                                     |
 |---------------------------------|------------------------------------------|
+| Settings menu (sound, network, screens, looks…) | `Win` + `P`              |
 | Lock                            | `Win` + `X`                              |
 | Power off / log out menu        | `Win` + `esc`                            |
 | Reload the i3 config            | `Win` + `shift` + `C`                    |
 | Restart i3 (keeps windows open) | `Win` + `shift` + `R`                    |
 | Volume up / down / mute         | `Win` + `=` / `Win` + `-` / `Win` + `M`  |
-| Volume (media keys)             | `f5` `f6` `f7` (speaker icons, with `fn` if needed; often grabbed by the host in a VM) |
+| Volume (media keys)             | keys with a speaker icon: `f1` `f2` `f3` on ThinkPads, `f5`-`f7` on others (with `fn` if needed); often grabbed by the host in a VM |
 | Volume with the mouse           | scroll on the bar's sound pill, click to mute/unmute |
 | Brightness                      | `f3` `f4` (sun icons, with `fn` if needed) |
 
