@@ -1,0 +1,68 @@
+configuration {
+    modi: "drun,run,window";
+    show-icons: true;
+    font: "JetBrainsMono Nerd Font 11";
+    display-drun: "apps";
+    display-run: "run";
+    display-window: "win";
+    drun-display-format: "{name}";
+}
+
+* {
+    bg:      #11141cf2;
+    pill:    #1a1e29;
+    fg:      #c8d3e0;
+    dim:     #5c6773;
+    accent:  #7ec46b;
+
+    background-color: transparent;
+    text-color: @fg;
+}
+
+window {
+    width: 520px;
+    background-color: @bg;
+    border: 2px;
+    border-color: @accent;
+    border-radius: 12px;
+    padding: 14px;
+}
+
+inputbar {
+    children: [ prompt, entry ];
+    spacing: 10px;
+    padding: 8px 12px;
+    background-color: @pill;
+    border-radius: 10px;
+}
+
+prompt { text-color: @accent; }
+entry  { placeholder: "rechercher…"; placeholder-color: @dim; }
+
+listview {
+    lines: 8;
+    spacing: 4px;
+    margin: 12px 0 0 0;
+    scrollbar: false;
+}
+
+element {
+    padding: 7px 12px;
+    spacing: 10px;
+    border-radius: 8px;
+}
+
+element normal.normal, element alternate.normal,
+element normal.active, element alternate.active,
+element normal.urgent, element alternate.urgent {
+    background-color: transparent;
+    text-color: @fg;
+}
+
+element selected.normal, element selected.active, element selected.urgent {
+    background-color: @pill;
+    text-color: @accent;
+}
+
+element-icon { size: 20px; }
+element-text { text-color: inherit; vertical-align: 0.5; }

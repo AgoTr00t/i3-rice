@@ -1,0 +1,142 @@
+# ─────────────────────────────────────────────────────────────
+#  i3 — config (Parrot OS / Kali / Debian)   i3 >= 4.22 (gaps intégrés)
+# ─────────────────────────────────────────────────────────────
+set $mod Mod4
+set $term kitty
+set $menu rofi -show drun
+
+font pango:JetBrainsMono Nerd Font 10
+
+# ── Apparence ────────────────────────────────────────────────
+default_border pixel 2
+default_floating_border pixel 2
+title_align center
+gaps inner 8
+gaps outer 2
+
+set $bg      #11141c
+set $pill    #1a1e29
+set $fg      #c8d3e0
+set $dim     #5c6773
+set $accent  #7ec46b
+set $urgent  #e06c75
+
+# classe                 bordure  fond     texte  indicateur bordure-enfant
+client.focused           $accent  $accent  $bg    $accent    $accent
+client.focused_inactive  $pill    $pill    $fg    $pill      $pill
+client.unfocused         $pill    $pill    $dim   $pill      $pill
+client.urgent            $urgent  $urgent  $bg    $urgent    $urgent
+client.background        $bg
+
+# ── Fenêtres flottantes ──────────────────────────────────────
+floating_modifier $mod
+for_window [window_role="pop-up"]      floating enable
+for_window [window_role="task_dialog"] floating enable
+for_window [window_type="dialog"]      floating enable
+for_window [class="Lxappearance"]      floating enable
+for_window [class="flameshot"]         floating enable
+
+# ── Applications ─────────────────────────────────────────────
+bindsym $mod+Return       exec --no-startup-id $term
+bindsym $mod+Shift+Return exec --no-startup-id $term -e tmux new-session -A -s main
+bindsym $mod+d            exec --no-startup-id $menu
+bindsym $mod+Tab          exec --no-startup-id rofi -show window
+bindsym $mod+n            exec --no-startup-id thunar
+bindsym $mod+x            exec --no-startup-id i3lock -c 11141c
+bindsym $mod+Escape       exec --no-startup-id ~/.config/rofi/powermenu.sh
+bindsym Print             exec --no-startup-id flameshot gui
+bindsym $mod+Shift+q      kill
+
+# ── Fond d'écran / style du terminal ─────────────────────────
+bindsym $mod+w            exec --no-startup-id ~/.config/i3/scripts/wallpaper.sh next
+bindsym $mod+Shift+w      exec --no-startup-id ~/.config/i3/scripts/wallpaper.sh pick
+bindsym $mod+t            exec --no-startup-id ~/.config/i3/scripts/theme.sh toggle
+
+# ── Son / luminosité ─────────────────────────────────────────
+bindsym XF86AudioRaiseVolume  exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ +5%
+bindsym XF86AudioLowerVolume  exec --no-startup-id pactl set-sink-volume @DEFAULT_SINK@ -5%
+bindsym XF86AudioMute         exec --no-startup-id pactl set-sink-mute @DEFAULT_SINK@ toggle
+bindsym XF86AudioMicMute      exec --no-startup-id pactl set-source-mute @DEFAULT_SOURCE@ toggle
+bindsym XF86MonBrightnessUp   exec --no-startup-id brightnessctl set +5%
+bindsym XF86MonBrightnessDown exec --no-startup-id brightnessctl set 5%-
+
+# ── Focus / déplacement (hjkl + flèches) ─────────────────────
+bindsym $mod+h focus left
+bindsym $mod+j focus down
+bindsym $mod+k focus up
+bindsym $mod+l focus right
+bindsym $mod+Left  focus left
+bindsym $mod+Down  focus down
+bindsym $mod+Up    focus up
+bindsym $mod+Right focus right
+
+bindsym $mod+Shift+h move left
+bindsym $mod+Shift+j move down
+bindsym $mod+Shift+k move up
+bindsym $mod+Shift+l move right
+bindsym $mod+Shift+Left  move left
+bindsym $mod+Shift+Down  move down
+bindsym $mod+Shift+Up    move up
+bindsym $mod+Shift+Right move right
+
+# ── Disposition ──────────────────────────────────────────────
+bindsym $mod+b split h
+bindsym $mod+v split v
+bindsym $mod+f fullscreen toggle
+bindsym $mod+s layout stacking
+bindsym $mod+Shift+t layout tabbed
+bindsym $mod+e layout toggle split
+bindsym $mod+Shift+space floating toggle
+bindsym $mod+space       focus mode_toggle
+bindsym $mod+a           focus parent
+
+# ── Espaces de travail ───────────────────────────────────────
+# bindcode = touche physique de la rangée des chiffres :
+# fonctionne en AZERTY comme en QWERTY, sans Maj.
+bindcode $mod+10 workspace number 1
+bindcode $mod+11 workspace number 2
+bindcode $mod+12 workspace number 3
+bindcode $mod+13 workspace number 4
+bindcode $mod+14 workspace number 5
+bindcode $mod+15 workspace number 6
+bindcode $mod+16 workspace number 7
+bindcode $mod+17 workspace number 8
+bindcode $mod+18 workspace number 9
+
+bindcode $mod+Shift+10 move container to workspace number 1
+bindcode $mod+Shift+11 move container to workspace number 2
+bindcode $mod+Shift+12 move container to workspace number 3
+bindcode $mod+Shift+13 move container to workspace number 4
+bindcode $mod+Shift+14 move container to workspace number 5
+bindcode $mod+Shift+15 move container to workspace number 6
+bindcode $mod+Shift+16 move container to workspace number 7
+bindcode $mod+Shift+17 move container to workspace number 8
+bindcode $mod+Shift+18 move container to workspace number 9
+
+# ── Session ──────────────────────────────────────────────────
+bindsym $mod+Shift+c reload
+bindsym $mod+Shift+r restart
+bindsym $mod+Shift+e exec --no-startup-id ~/.config/rofi/powermenu.sh
+
+# ── Redimensionnement ────────────────────────────────────────
+mode "resize" {
+    bindsym h resize shrink width  5 px or 5 ppt
+    bindsym j resize grow   height 5 px or 5 ppt
+    bindsym k resize shrink height 5 px or 5 ppt
+    bindsym l resize grow   width  5 px or 5 ppt
+    bindsym Left  resize shrink width  5 px or 5 ppt
+    bindsym Down  resize grow   height 5 px or 5 ppt
+    bindsym Up    resize shrink height 5 px or 5 ppt
+    bindsym Right resize grow   width  5 px or 5 ppt
+    bindsym Return mode "default"
+    bindsym Escape mode "default"
+    bindsym $mod+r mode "default"
+}
+bindsym $mod+r mode "resize"
+
+# ── Démarrage ────────────────────────────────────────────────
+exec        --no-startup-id ~/.config/picom/launch.sh
+exec        --no-startup-id dunst
+exec        --no-startup-id ~/.config/i3/scripts/vm-tools.sh
+exec_always --no-startup-id ~/.config/i3/scripts/wallpaper.sh
+exec_always --no-startup-id ~/.config/polybar/launch.sh
