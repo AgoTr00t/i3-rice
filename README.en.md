@@ -157,6 +157,7 @@ machine) is in [CHEATSHEET.en.md](CHEATSHEET.en.md).
 | `Super+Shift+Space`      | floating window                 |
 | `Super+r`                | resize mode                     |
 | `Super+x`                | lock                            |
+| `Super+=` / `Super+-` / `Super+m` | volume up / down / mute  |
 | `Super+Esc`              | session menu                    |
 | `Print Screen`           | screenshot (flameshot)          |
 | `Super+Shift+c` / `+r`   | reload / restart i3             |

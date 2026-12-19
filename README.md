@@ -160,6 +160,7 @@ virtuelle) est dans [CHEATSHEET.md](CHEATSHEET.md).
 | `Super+Maj+Espace`      | fenêtre flottante              |
 | `Super+r`               | mode redimensionnement         |
 | `Super+x`               | verrouiller                    |
+| `Super+=` / `Super+-` / `Super+m` | volume + / - / muet      |
 | `Super+Échap`           | menu session                   |
 | `Impr écran`            | capture (flameshot)            |
 | `Super+Maj+c` / `+r`    | recharger / redémarrer i3      |

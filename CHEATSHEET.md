@@ -244,7 +244,9 @@ systèmes pour lesquels tu as un accord écrit.
 | Menu éteindre / déconnexion     | `Win` + `esc`                            |
 | Recharger la config i3          | `Win` + `shift` + `C`                    |
 | Redémarrer i3 (sans tout fermer)| `Win` + `shift` + `R`                    |
-| Volume                          | `f5` `f6` `f7` (icônes haut-parleur, avec `fn` si besoin) |
+| Volume + / - / muet             | `Win` + `=` / `Win` + `-` / `Win` + `M`  |
+| Volume (touches multimédia)     | `f5` `f6` `f7` (icônes haut-parleur, avec `fn` si besoin ; souvent capturées par l'hôte en VM) |
+| Volume à la souris              | molette sur la pilule son de la barre, clic pour couper/rétablir |
 | Luminosité                      | `f3` `f4` (icônes soleil, avec `fn` si besoin) |
 
 Si les lettres tapées ne correspondent pas aux touches : `setxkbmap us`.

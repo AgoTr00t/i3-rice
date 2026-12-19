@@ -242,7 +242,9 @@ systems you have written permission for.
 | Power off / log out menu        | `Win` + `esc`                            |
 | Reload the i3 config            | `Win` + `shift` + `C`                    |
 | Restart i3 (keeps windows open) | `Win` + `shift` + `R`                    |
-| Volume                          | `f5` `f6` `f7` (speaker icons, with `fn` if needed) |
+| Volume up / down / mute         | `Win` + `=` / `Win` + `-` / `Win` + `M`  |
+| Volume (media keys)             | `f5` `f6` `f7` (speaker icons, with `fn` if needed; often grabbed by the host in a VM) |
+| Volume with the mouse           | scroll on the bar's sound pill, click to mute/unmute |
 | Brightness                      | `f3` `f4` (sun icons, with `fn` if needed) |
 
 If the letters you type do not match the keys: `setxkbmap us`.
