@@ -62,6 +62,11 @@ if [ "${#ABSENT[@]}" -gt 0 ] || [ ! -f /usr/share/xsessions/i3.desktop ]; then
     exit 1
 fi
 
+# Luminosité sans sudo (brightnessctl) : il faut être dans le groupe video.
+if ! id -nG | grep -qw video; then
+    sudo usermod -aG video "$USER" && warn "Ajouté au groupe video : la luminosité au clavier marchera après ta prochaine connexion."
+fi
+
 # ── 2. Police Nerd Font (icônes de la barre) ─────────────────
 FONT_DIR="$HOME/.local/share/fonts/JetBrainsMonoNerd"
 if fc-list | grep -qi "JetBrainsMono Nerd Font"; then

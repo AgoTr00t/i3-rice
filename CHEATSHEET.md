@@ -248,7 +248,7 @@ systèmes pour lesquels tu as un accord écrit.
 | Volume + / - / muet             | `Win` + `=` / `Win` + `-` / `Win` + `M`  |
 | Volume (touches multimédia)     | touches avec icône haut-parleur : `f1` `f2` `f3` sur ThinkPad, `f5`-`f7` sur d'autres (avec `fn` si besoin) ; souvent capturées par l'hôte en VM |
 | Volume à la souris              | molette sur la pilule son de la barre, clic pour couper/rétablir |
-| Luminosité                      | `f3` `f4` (icônes soleil, avec `fn` si besoin) |
+| Luminosité                      | touches avec icône soleil : `f5` `f6` sur ThinkPad (avec `fn` si besoin), ou `Win` + `shift` + `-` / `Win` + `shift` + `=` |
 
 Si les lettres tapées ne correspondent pas aux touches : `setxkbmap us`.
 

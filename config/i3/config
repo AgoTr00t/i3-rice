@@ -64,6 +64,9 @@ bindsym $mod+minus            exec --no-startup-id pactl set-sink-volume @DEFAUL
 bindsym $mod+m                exec --no-startup-id pactl set-sink-mute @DEFAULT_SINK@ toggle
 bindsym XF86MonBrightnessUp   exec --no-startup-id brightnessctl set +5%
 bindsym XF86MonBrightnessDown exec --no-startup-id brightnessctl set 5%-
+# Secours sans touches luminosité : Super+Maj+= / Super+Maj+-
+bindsym $mod+Shift+equal      exec --no-startup-id brightnessctl set +5%
+bindsym $mod+Shift+minus      exec --no-startup-id brightnessctl set 5%-
 
 # ── Focus / déplacement (hjkl + flèches) ─────────────────────
 bindsym $mod+h focus left

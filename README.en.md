@@ -160,6 +160,7 @@ machine) is in [CHEATSHEET.en.md](CHEATSHEET.en.md).
 | `Super+x`                | lock                            |
 | `Super+p`                | Settings menu                   |
 | `Super+=` / `Super+-` / `Super+m` | volume up / down / mute  |
+| `Super+Shift+=` / `Super+Shift+-` | brightness up / down     |
 | `Super+Esc`              | session menu                    |
 | `Print Screen`           | screenshot (flameshot)          |
 | `Super+Shift+c` / `+r`   | reload / restart i3             |

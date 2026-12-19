@@ -163,6 +163,7 @@ virtuelle) est dans [CHEATSHEET.md](CHEATSHEET.md).
 | `Super+x`               | verrouiller                    |
 | `Super+p`               | menu Paramètres                |
 | `Super+=` / `Super+-` / `Super+m` | volume + / - / muet      |
+| `Super+Maj+=` / `Super+Maj+-` | luminosité + / -           |
 | `Super+Échap`           | menu session                   |
 | `Impr écran`            | capture (flameshot)            |
 | `Super+Maj+c` / `+r`    | recharger / redémarrer i3      |

@@ -246,7 +246,7 @@ systems you have written permission for.
 | Volume up / down / mute         | `Win` + `=` / `Win` + `-` / `Win` + `M`  |
 | Volume (media keys)             | keys with a speaker icon: `f1` `f2` `f3` on ThinkPads, `f5`-`f7` on others (with `fn` if needed); often grabbed by the host in a VM |
 | Volume with the mouse           | scroll on the bar's sound pill, click to mute/unmute |
-| Brightness                      | `f3` `f4` (sun icons, with `fn` if needed) |
+| Brightness                      | keys with a sun icon: `f5` `f6` on ThinkPads (with `fn` if needed), or `Win` + `shift` + `-` / `Win` + `shift` + `=` |
 
 If the letters you type do not match the keys: `setxkbmap us`.
 
