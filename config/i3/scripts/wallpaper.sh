@@ -48,4 +48,6 @@ case "${1:-restore}" in
 esac
 
 echo "${walls[$idx]}" > "$STATE"
+# Prépare l'image de l'écran de verrouillage en arrière-plan.
+( "$CONF/i3/scripts/lock.sh" --prepare >/dev/null 2>&1 & )
 exec feh --no-fehbg --bg-fill "${walls[$idx]}"

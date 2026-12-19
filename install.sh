@@ -21,7 +21,7 @@ fi
 
 # ── 1. Paquets ───────────────────────────────────────────────
 PKGS=(
-    xserver-xorg xinit i3-wm i3lock
+    xserver-xorg xinit i3-wm i3lock imagemagick x11-utils
     polybar rofi picom kitty tmux dunst libnotify-bin feh zsh
     brightnessctl pulseaudio-utils flameshot thunar lxappearance
     network-manager fonts-jetbrains-mono curl unzip fontconfig
